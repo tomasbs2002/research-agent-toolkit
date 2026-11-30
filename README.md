@@ -1,14 +1,14 @@
-# Project Toolkit
+# Research Agent Toolkit
 
-Project Toolkit is a Linux command-line launcher and local Zotero evidence workflow for Codex. It gives each research project its own reference map, paper request checklist, and search index.
+Research Agent Toolkit is a Linux command-line launcher and local Zotero evidence workflow for Codex. It gives each research project its own reference map, paper request checklist, and search index.
 
 ## Quickstart
 
 You need Python 3.11 or later with SQLite FTS5, Poppler’s `pdftotext`, and a local Zotero library with PDF attachments. Codex CLI is required to launch an agent. Obsidian and `fzf` are optional. A Markdown editor and the numbered picker work too.
 
 ```sh
-git clone https://github.com/tomasbs2002/agent-toolkit.git
-cd agent-toolkit
+git clone https://github.com/tomasbs2002/research-agent-toolkit.git
+cd research-agent-toolkit
 mkdir -p "$HOME/.local/bin"
 ln -s "$PWD/projects" "$HOME/.local/bin/projects"
 ```
